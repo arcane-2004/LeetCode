@@ -2,32 +2,15 @@ class Solution {
 public:
     vector<vector<int>> findDifference(vector<int>& nums1, vector<int>& nums2) {
         
-        unordered_set<int> st1;
-        unordered_set<int> st2;
+        set<int> st1(begin(nums1), end(nums1));
+        set<int> st2(begin(nums2), end(nums2));
 
-        for(int i: nums1){
-            st1.insert(i);
-        }
+        vector<int> v1;
+        vector<int> v2;
 
-        for(int i: nums2){
-            st2.insert(i);
-        }
+        set_difference(begin(st1), end(st1), begin(st2), end(st2), back_inserter(v1));
+        set_difference(begin(st2), end(st2), begin(st1), end(st1), back_inserter(v2));
 
-        vector<int> ans1;
-        vector<int> ans2;
-
-        for(int i: st1){
-            if(!st2.count(i)){
-                ans1.push_back(i);
-            }
-        }
-
-        for(int i: st2){
-            if(!st1.count(i)){
-                ans2.push_back(i);
-            }
-        }
-
-        return {ans1, ans2};
+        return {v1, v2};
     }
 };
