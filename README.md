@@ -74,6 +74,7 @@
 | [0242-valid-anagram](https://github.com/arcane-2004/LeetCode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/arcane-2004/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/arcane-2004/LeetCode/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/arcane-2004/LeetCode/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/arcane-2004/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/arcane-2004/LeetCode/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/arcane-2004/LeetCode/tree/master/0678-valid-parenthesis-string) |
@@ -444,6 +445,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/arcane-2004/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/arcane-2004/LeetCode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/arcane-2004/LeetCode/tree/master/0225-implement-stack-using-queues) |
+| [0394-decode-string](https://github.com/arcane-2004/LeetCode/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/arcane-2004/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/arcane-2004/LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/arcane-2004/LeetCode/tree/master/0735-asteroid-collision) |
@@ -490,6 +492,7 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/arcane-2004/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/arcane-2004/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/arcane-2004/LeetCode/tree/master/0394-decode-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/arcane-2004/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Monotonic Stack
 |  |
