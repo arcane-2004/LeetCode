@@ -212,6 +212,7 @@
 | [0257-binary-tree-paths](https://github.com/arcane-2004/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/arcane-2004/LeetCode/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/arcane-2004/LeetCode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/arcane-2004/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/arcane-2004/LeetCode/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/arcane-2004/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/arcane-2004/LeetCode/tree/master/0802-find-eventual-safe-states) |
@@ -231,6 +232,7 @@
 | [0322-coin-change](https://github.com/arcane-2004/LeetCode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/arcane-2004/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/arcane-2004/LeetCode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/arcane-2004/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/arcane-2004/LeetCode/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/arcane-2004/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/arcane-2004/LeetCode/tree/master/0802-find-eventual-safe-states) |
@@ -309,6 +311,7 @@
 | [0279-perfect-squares](https://github.com/arcane-2004/LeetCode/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/arcane-2004/LeetCode/tree/master/0292-nim-game) |
 | [0628-maximum-product-of-three-numbers](https://github.com/arcane-2004/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/arcane-2004/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0840-magic-squares-in-grid](https://github.com/arcane-2004/LeetCode/tree/master/0840-magic-squares-in-grid) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/arcane-2004/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/arcane-2004/LeetCode/tree/master/1137-n-th-tribonacci-number) |
@@ -448,6 +451,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/arcane-2004/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/arcane-2004/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/arcane-2004/LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1386-cinema-seat-allocation](https://github.com/arcane-2004/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/arcane-2004/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
