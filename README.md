@@ -75,6 +75,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/arcane-2004/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/arcane-2004/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/arcane-2004/LeetCode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/arcane-2004/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/arcane-2004/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/arcane-2004/LeetCode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/arcane-2004/LeetCode/tree/master/0394-decode-string) |
@@ -207,6 +208,7 @@
 | [0207-course-schedule](https://github.com/arcane-2004/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/arcane-2004/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/arcane-2004/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/arcane-2004/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/arcane-2004/LeetCode/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/arcane-2004/LeetCode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/arcane-2004/LeetCode/tree/master/0733-flood-fill) |
@@ -332,6 +334,7 @@
 |  |
 | ------- |
 | [0077-combinations](https://github.com/arcane-2004/LeetCode/tree/master/0077-combinations) |
+| [0257-binary-tree-paths](https://github.com/arcane-2004/LeetCode/tree/master/0257-binary-tree-paths) |
 ## Topological Sort
 |  |
 | ------- |
@@ -520,6 +523,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/arcane-2004/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arcane-2004/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/arcane-2004/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/arcane-2004/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/arcane-2004/LeetCode/tree/master/0437-path-sum-iii) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/arcane-2004/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0872-leaf-similar-trees](https://github.com/arcane-2004/LeetCode/tree/master/0872-leaf-similar-trees) |
@@ -535,6 +539,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/arcane-2004/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arcane-2004/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/arcane-2004/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/arcane-2004/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/arcane-2004/LeetCode/tree/master/0437-path-sum-iii) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/arcane-2004/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0872-leaf-similar-trees](https://github.com/arcane-2004/LeetCode/tree/master/0872-leaf-similar-trees) |
